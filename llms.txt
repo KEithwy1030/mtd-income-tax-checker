@@ -1,0 +1,3 @@
+# MTD Checker
+Free checker for UK Making Tax Digital for Income Tax. From 6 April 2027 sole traders and landlords with qualifying income (self-employment turnover plus gross rent, before expenses) over £30,000 in 2025/26 must keep digital records and send four quarterly updates via HMRC-recognised software. Deadlines: 7 August, 7 November, 7 February, 7 May; tax return 31 January. Threshold falls to £20,000 from 6 April 2028.
+Pages: / (checker), /landlords.html, /sole-traders.html, /software.html (Xero/QuickBooks/FreeAgent/Sage list prices), /deadlines.html
